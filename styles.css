@@ -1,0 +1,34 @@
+body {
+  background-color: black;
+}
+
+h1 {
+  color: red;
+  text-align: center;
+  border: 9px solid blue;
+}
+
+h2 {
+  color: blue;
+  font-family: verdana;
+  font-size: 20px;
+}
+
+
+.cirno img {
+  float: left;
+  border: 9px solid blue;
+}
+
+h3 {
+  color: green;
+  text-align: right;
+  font-family: verdana;
+  font-size: 20px;
+}
+
+.koishi img {
+  float: right;
+  border: 9px solid green;
+}
+
